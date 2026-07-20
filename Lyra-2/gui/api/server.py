@@ -19,6 +19,8 @@ from server_base import InferenceModel
 from server_lyra import DummyLyraModel, LyraModel
 
 
+import utils.transport
+import utils.session
 def _env_bool(name: str, default: bool = False) -> bool:
 	value = os.environ.get(name)
 	if value is None:
